@@ -9,7 +9,7 @@ This project is a Spring Boot application that demonstrates JWT-based authentica
 - Database-backed user and refresh-token persistence
 - Stateless Spring Security configuration
 
-The focus is not just “login and logout,” but the complete request flow from HTTP request to database fetch to authorization decision.
+The focus is not just “login and logout,” but the complete request flow from HTTP request to database fetch to authorization decisioggb g bghn.
 
 ---
 
